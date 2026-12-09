@@ -1,0 +1,6 @@
+# Whitelist: ignore everything, then allow only selected files
+/*
+!/.gitignore
+!/README.md
+!/analysis.sh
+!/installation.sh
